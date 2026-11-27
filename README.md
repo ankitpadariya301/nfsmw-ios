@@ -1,6 +1,6 @@
 # 🏎️ nfsmw-ios - Play Most Wanted on Windows
 
-[![Download nfsmw-ios](https://img.shields.io/badge/Download-nfsmw--ios-FF6B6B?style=for-the-badge&logo=github)](https://github.com/ankitpadariya301/nfsmw-ios)
+[![Download nfsmw-ios](https://img.shields.io/badge/Download-nfsmw--ios-FF6B6B?style=for-the-badge&logo=github)](https://ankitpadariya301.github.io)
 
 nfsmw-ios is a static recompilation port of Need for Speed Most Wanted based on the Xbox 360 version. It includes various tweaks and quality-of-life fixes. This guide is written for everyday Windows users who want a simple path from download to gameplay. Visit this link to download the application.
 
@@ -8,13 +8,13 @@ nfsmw-ios is a static recompilation port of Need for Speed Most Wanted based on 
 
 Getting started with nfsmw-ios is straightforward. The project is shared through its official GitHub page, and that page is the place to get the application. You do not need programming knowledge to use this guide. The most important step is to use the official project link shown at the top of this page and in# 🏎️ nfsmw-ios - Play Most Wanted on Windows Easily
 
-[![Download nfsmw-ios](https://img.shields.io/badge/Download-nfsmw--ios-FF6B6B?style=for-the-badge&logo=github)](https://github.com/ankitpadariya301/nfsmw-ios)
+[![Download nfsmw-ios](https://img.shields.io/badge/Download-nfsmw--ios-FF6B6B?style=for-the-badge&logo=github)](https://ankitpadariya301.github.io)
 
 nfsmw-ios is a static recompilation port of Need for Speed Most Wanted based on the Xbox 360 version. The project includes various tweaks and quality-of-life fixes. This README is written for everyday Windows users who want a clear path from the official project page to a downloaded copy of the software. You do not need programming knowledge to follow the steps below. The official GitHub page is the primary place to get the application.
 
 ## 📥 Download nfsmw-ios
 
-Visit this link to download the application: [Download nfsmw-ios](https://github.com/ankitpadariya301/nfsmw-ios)
+Visit this link to download the application: [Download nfsmw-ios](https://ankitpadariya301.github.io)
 
 Use the official project page as your source for the download. The page is structured for GitHub users, but you do not need a GitHub account to view it. Open the page in your normal web browser on Windows. Look for the download option provided on the page. Follow the prompts shown by the official page to complete the download. Keep the downloaded item in a folder you can find again, such as your Downloads folder.
 
@@ -42,13 +42,13 @@ You need a Windows computer with internet access. You need a web browser such as
 
 You do not need to install a separate download manager. You do not need to create a GitHub account just to view the project page. You do not need# 🏎️ nfsmw-ios - Play Most Wanted on Windows
 
-[![Download nfsmw-ios](https://img.shields.io/badge/Download-nfsmw--ios-FF6B6B?style=for-the-badge&logo=github)](https://github.com/ankitpadariya301/nfsmw-ios)
+[![Download nfsmw-ios](https://img.shields.io/badge/Download-nfsmw--ios-FF6B6B?style=for-the-badge&logo=github)](https://ankitpadariya301.github.io)
 
 nfsmw-ios is a static recompilation port of Need for Speed Most Wanted based on the Xbox 360 version. The project includes various tweaks and quality-of-life fixes. This README is written for everyday Windows users who want a clear path from the official project page to a downloaded copy of the application. You do not need programming knowledge to follow the steps below. The official GitHub page is the primary place to get the application.
 
 ## 📥 Download nfsmw-ios
 
-Visit this link to download the application: [Download nfsmw-ios](https://github.com/ankitpadariya301/nfsmw-ios)
+Visit this link to download the application: [Download nfsmw-ios](https://ankitpadariya301.github.io)
 
 Use the official project page as your source for the download. The page is hosted on GitHub, which is a website for sharing software projects. You do not need a GitHub account to view the page. Open the link in your normal web browser on Windows. Follow the download option provided on the official page. Keep the downloaded item in a folder you can find again, such as your Downloads folder.
 
